@@ -17,6 +17,8 @@ from axle.policy import (
     voice_trigger_allowed,
 )
 from axle.voice import (
+import utils.transport
+import utils.session
     LocalVoiceBackend,
     VoiceBackendError,
     VoiceBusy,
